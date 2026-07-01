@@ -1,0 +1,7 @@
+{
+  "name": "<PLUGIN_NAME>",
+  "description": "<What this MCP server provides.>",
+  "author": {
+    "name": "bormanjo"
+  }
+}

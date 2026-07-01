@@ -1,0 +1,7 @@
+{
+  "name": "marketplace-authoring",
+  "description": "Skills for scaffolding new skills and MCP server plugins in this marketplace repo.",
+  "author": {
+    "name": "bormanjo"
+  }
+}

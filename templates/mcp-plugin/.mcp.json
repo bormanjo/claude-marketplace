@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "<SERVER_NAME>": {
+      "command": "npx",
+      "args": ["-y", "<package-or-binary>"]
+    }
+  }
+}

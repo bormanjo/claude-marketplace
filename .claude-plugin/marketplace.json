@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "bormanjo",
+  "owner": {
+    "name": "bormanjo",
+    "email": "12824247+bormanjo@users.noreply.github.com"
+  },
+  "description": "Personal marketplace of skills and MCP servers.",
+  "plugins": [
+    {
+      "name": "bormanjo-skills",
+      "source": "./plugins/bormanjo-skills",
+      "description": "General-purpose skills."
+    },
+    {
+      "name": "marketplace-authoring",
+      "source": "./plugins/marketplace-authoring",
+      "description": "Skills for scaffolding new plugins in this repo."
+    },
+    {
+      "name": "mcp-example",
+      "source": "./plugins/mcp-example",
+      "description": "Template MCP server plugin."
+    }
+  ]
+}

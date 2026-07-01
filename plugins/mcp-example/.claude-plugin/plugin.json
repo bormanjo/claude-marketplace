@@ -1,0 +1,7 @@
+{
+  "name": "mcp-example",
+  "description": "Template MCP server plugin. Copy this to plugins/mcp-<name>/ as a starting point for a real server.",
+  "author": {
+    "name": "bormanjo"
+  }
+}
